@@ -1,0 +1,17 @@
+
+# Compiled C++ executables
+*.out
+*.exe
+*.o
+a.out
+
+# Debug files
+*.dSYM/
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.swp
+
